@@ -1,0 +1,241 @@
+{
+  "editor": "JLCEDA Pro 4.1.128",
+  "project": "MMY-TwoWheelRobot",
+  "version": "V1.2",
+  "sourceFilesValidated": 38,
+  "archiveSHA256": "46ec2693d7f4ee7255899b1fc80b44b7987d1eeabc00a654fd90b777d74573ab",
+  "archiveCRC": "passed",
+  "counts": {
+    "FOOTPRINT": 37,
+    "SYMBOL": 50,
+    "DEVICE": 53,
+    "BOARD": 5,
+    "SCH": 5,
+    "SCH_PAGE": 28,
+    "PCB": 5,
+    "CONFIG": 1,
+    "BLOB": 1
+  },
+  "boardMap": [
+    {
+      "name": "01-Main",
+      "bid": "a12b010000000001",
+      "schid": "a12b010000000002",
+      "pid": "a12b010000000003",
+      "pages": [
+        "a12b010000000010",
+        "a12b010000000011",
+        "a12b010000000012",
+        "a12b010000000013",
+        "a12b010000000014",
+        "a12b010000000015",
+        "a12b010000000016",
+        "a12b010000000017",
+        "a12b010000000018"
+      ]
+    },
+    {
+      "name": "02-IMU",
+      "bid": "a12b020000000001",
+      "schid": "a12b020000000002",
+      "pid": "a12b020000000003",
+      "pages": [
+        "a12b020000000010"
+      ]
+    },
+    {
+      "name": "03-Main-V1.1",
+      "bid": "a12b030000000001",
+      "schid": "a12b030000000002",
+      "pid": "a12b030000000003",
+      "pages": [
+        "a12b030000000010",
+        "a12b030000000011",
+        "a12b030000000012",
+        "a12b030000000013",
+        "a12b030000000014",
+        "a12b030000000015",
+        "a12b030000000016",
+        "a12b030000000017"
+      ]
+    },
+    {
+      "name": "04-Main-V1.0",
+      "bid": "a12b040000000001",
+      "schid": "a12b040000000002",
+      "pid": "a12b040000000003",
+      "pages": [
+        "a12b040000000010",
+        "a12b040000000011",
+        "a12b040000000012",
+        "a12b040000000013",
+        "a12b040000000014",
+        "a12b040000000015",
+        "a12b040000000016",
+        "a12b040000000017"
+      ]
+    },
+    {
+      "name": "05-Reference",
+      "bid": "a12b050000000001",
+      "schid": "a12b050000000002",
+      "pid": "a12b050000000003",
+      "pages": [
+        "a12b050000000010",
+        "a12b050000000011"
+      ]
+    }
+  ],
+  "checks": {
+    "01-Main": {
+      "components": 110,
+      "comparedPinNumbers": 423,
+      "netDifferences": [],
+      "tracks": 1144,
+      "vias": 243,
+      "copperRegions": 4,
+      "DRC": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1797456711678
+      },
+      "ratlines": [],
+      "keyPins": {
+        "J1": {
+          "0": "GND",
+          "1": "GND",
+          "2": "+3V3",
+          "3": "OLED_SCL",
+          "4": "OLED_SDA"
+        },
+        "U6": {
+          "1": "GND",
+          "2": "+3V3",
+          "3": "EN",
+          "4": "IIC2_SDA_A",
+          "5": "IIC2_SCL_A",
+          "6": "PWM3_A",
+          "7": "PWM2_A",
+          "8": "PWM1_A",
+          "9": "EN_A",
+          "10": "ADC",
+          "11": "",
+          "12": "",
+          "13": "RX1",
+          "14": "TX1",
+          "15": "SCLK",
+          "16": "",
+          "17": "MOSI",
+          "18": "MISO",
+          "19": "SERVO1",
+          "20": "SERVO2",
+          "21": "CS1",
+          "22": "SERVO4",
+          "23": "SERVO3",
+          "24": "OLED_SCL",
+          "25": "OLED_SDA",
+          "26": "",
+          "27": "GPIO0",
+          "28": "USER_LED",
+          "29": "",
+          "30": "EN_B",
+          "31": "PWM3_B",
+          "32": "PWM2_B",
+          "33": "PWM1_B",
+          "34": "IIC2_SDA_B",
+          "35": "IIC2_SCL_B",
+          "36": "USART0_RX",
+          "37": "USART0_TX",
+          "38": "TX2",
+          "39": "RX2",
+          "40": "GND",
+          "41": "GND"
+        },
+        "IMU": {
+          "1": "+5V",
+          "2": "GND",
+          "3": "SCLK",
+          "4": "MOSI",
+          "5": "MISO",
+          "6": "CS1",
+          "7": "",
+          "8": "GND"
+        },
+        "R31": {
+          "1": "+3V3",
+          "2": "OLED_SCL"
+        },
+        "R32": {
+          "1": "+3V3",
+          "2": "OLED_SDA"
+        },
+        "C43": {
+          "1": "+3V3",
+          "2": "GND"
+        },
+        "C44": {
+          "1": "+3V3",
+          "2": "GND"
+        }
+      }
+    },
+    "02-IMU": {
+      "components": 18,
+      "comparedPinNumbers": 57,
+      "netDifferences": [],
+      "tracks": 118,
+      "vias": 17,
+      "copperRegions": 2,
+      "DRC": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1797456705842
+      },
+      "ratlines": [],
+      "keyPins": {
+        "H1": {
+          "1": "+5V",
+          "2": "GND",
+          "3": "SCLK",
+          "4": "MOSI",
+          "5": "MISO",
+          "6": "CS1",
+          "7": "INT1",
+          "8": "H_INT2"
+        },
+        "U1": {
+          "1": "MISO",
+          "2": "",
+          "3": "",
+          "4": "INT1",
+          "5": "3V3",
+          "6": "GND",
+          "7": "GND",
+          "8": "3V3",
+          "9": "INT2",
+          "10": "",
+          "11": "",
+          "12": "CS1",
+          "13": "SCLK",
+          "14": "MOSI"
+        },
+        "U2": {
+          "1": "+5V",
+          "2": "GND",
+          "3": "+5V",
+          "4": "BP",
+          "5": "3V3"
+        },
+        "R7": {
+          "1": "INT2",
+          "2": "H_INT2"
+        }
+      }
+    }
+  },
+  "scope": "01 and 02 only. No physical verification."
+}

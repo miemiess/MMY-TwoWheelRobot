@@ -1,0 +1,42 @@
+# Local reference mirrors and concept drafts
+/references/
+/hardware/concepts/
+/hardware/pcb/mini-replica/*
+!/hardware/pcb/mini-replica/MMY-TwoWheelRobot/
+*.zip
+*.bak
+*.tmp
+*_backup/
+**/.history/
+
+# Machine-specific configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.local
+*.local.*
+secrets.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Firmware, ROS 2 and Python outputs
+.pio/
+.venv/
+__pycache__/
+*.pyc
+build/
+install/
+log/
+*.elf
+*.hex
+*.bin
+*.map
+*.db3
+*.mcap
