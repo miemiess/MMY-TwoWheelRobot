@@ -15,6 +15,8 @@ JST SH 1.00 mm 立贴座 BM04B-SRSS-TB(LF)(SN)，立创 C160390，位于主板�
 | 3 | C | SCL / SCK | OLED_SCL | U6.24 · GPIO47 |
 | 4 | D | SDA | OLED_SDA | U6.25 · GPIO48 |
 
+R31（SCL）和 R32（SDA）默认留空。若屏幕未提供上拉，按[装配说明](ASSEMBLY.md)在背面两个 0402 位置各补装 4.7 kΩ 到 +3V3。
+
 U6.26 为 GPIO45，保持空闲。更换模组前核对 [乐鑫引脚表](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf) 的电压域，N16R16V 版本的 GPIO47、48 工作在 1.8 V。线束另一端先核对 VCC 与 GND 的顺序，不能仅凭“四针”判定直通。
 
 [OLED 原理图](01-OLED-schematic.png) · [主板背面](01-Main-bottom.png) · [调试示例](../../../../firmware/MMY_OLED_Demo/README.md)

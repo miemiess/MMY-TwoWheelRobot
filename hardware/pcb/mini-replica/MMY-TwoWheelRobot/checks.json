@@ -3,7 +3,7 @@
   "project": "MMY-TwoWheelRobot",
   "version": "V1.2",
   "sourceFilesValidated": 38,
-  "archiveSHA256": "46ec2693d7f4ee7255899b1fc80b44b7987d1eeabc00a654fd90b777d74573ab",
+  "archiveSHA256": "03d186675faa8c8198462f1c193d0d917ab0b7ab15ef49ffcbac2f62aa6aaac1",
   "archiveCRC": "passed",
   "counts": {
     "FOOTPRINT": 37,
@@ -99,7 +99,7 @@
         "totalCount": 0,
         "failedItems": 0,
         "violations": [],
-        "checkedAt": 1797456711678
+        "checkedAt": 1797457745474
       },
       "ratlines": [],
       "keyPins": {
@@ -179,6 +179,73 @@
           "1": "+3V3",
           "2": "GND"
         }
+      },
+      "excludedFromBom": [
+        "D3",
+        "D4",
+        "H2",
+        "R19",
+        "R26",
+        "R31",
+        "R32",
+        "SW1",
+        "U1",
+        "U5"
+      ],
+      "defaultFittedCount": 100,
+      "reservedPullups": {
+        "R31": {
+          "addIntoBOM": false,
+          "convertToPCB": true,
+          "pads": [
+            {
+              "number": "2",
+              "net": "OLED_SCL",
+              "xMil": 1149.3,
+              "yMil": 1704.7,
+              "shape": "RECT",
+              "widthMil": 22.3,
+              "heightMil": 21.3,
+              "layer": 2
+            },
+            {
+              "number": "1",
+              "net": "+3V3",
+              "xMil": 1115.2,
+              "yMil": 1704.7,
+              "shape": "RECT",
+              "widthMil": 22.3,
+              "heightMil": 21.3,
+              "layer": 2
+            }
+          ]
+        },
+        "R32": {
+          "addIntoBOM": false,
+          "convertToPCB": true,
+          "pads": [
+            {
+              "number": "2",
+              "net": "OLED_SDA",
+              "xMil": 1149.3,
+              "yMil": 1651.6,
+              "shape": "RECT",
+              "widthMil": 22.3,
+              "heightMil": 21.3,
+              "layer": 2
+            },
+            {
+              "number": "1",
+              "net": "+3V3",
+              "xMil": 1115.2,
+              "yMil": 1651.6,
+              "shape": "RECT",
+              "widthMil": 22.3,
+              "heightMil": 21.3,
+              "layer": 2
+            }
+          ]
+        }
       }
     },
     "02-IMU": {
@@ -193,7 +260,7 @@
         "totalCount": 0,
         "failedItems": 0,
         "violations": [],
-        "checkedAt": 1797456705842
+        "checkedAt": 1797457749850
       },
       "ratlines": [],
       "keyPins": {
@@ -234,7 +301,11 @@
           "1": "INT2",
           "2": "H_INT2"
         }
-      }
+      },
+      "excludedFromBom": [
+        "R7"
+      ],
+      "defaultFittedCount": 17
     }
   },
   "scope": "01 and 02 only. No physical verification."
